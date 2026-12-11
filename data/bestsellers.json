@@ -1,10 +1,10 @@
 {
-  "v": "50c684ea46",
-  "count": 71,
+  "v": "7e4849654b",
+  "count": 83,
   "source": "source_20261129.csv",
   "rows": [
     [
-      "6.00",
+      "2.00",
       "Fleetwood Mac",
       "Albatross",
       "7\"",
@@ -14,7 +14,7 @@
       "1968"
     ],
     [
-      "7.00",
+      "2.00",
       "Fleetwood Mac",
       "The Green Manalishi",
       "7\"",
@@ -24,19 +24,19 @@
       "1970"
     ],
     [
-      "6.00",
+      "2.00",
       "Fleetwood Mac",
       "Little Lies",
       "7\"",
       "Electronic",
       "VG/VG",
-      "W8291T",
+      "W8291",
       "1987"
     ],
     [
-      "4.80",
-      "Fleetwood Mac Oh Diane",
-      "",
+      "2.00",
+      "Fleetwood Mac",
+      "Oh Diane",
       "7\"",
       "",
       "VG/VG",
@@ -44,7 +44,17 @@
       "1982"
     ],
     [
-      "6.00",
+      "2.00",
+      "Paul McCartney",
+      "Coming Up",
+      "7\"",
+      "",
+      "VG/VG+",
+      "R 6035",
+      "1980"
+    ],
+    [
+      "2.00",
       "Paul McCartney",
       "Ebony And Ivory",
       "7\"",
@@ -54,7 +64,7 @@
       "1982"
     ],
     [
-      "6.00",
+      "2.00",
       "Paul McCartney",
       "Ebony And Ivory / Rainclouds",
       "7\"",
@@ -64,7 +74,7 @@
       "1982"
     ],
     [
-      "8.00",
+      "5.00",
       "Paul McCartney",
       "Give My Regards To Broad Street",
       "LP",
@@ -74,7 +84,7 @@
       "1984"
     ],
     [
-      "6.00",
+      "2.00",
       "Paul McCartney",
       "No More Lonely Nights",
       "7\"",
@@ -84,7 +94,7 @@
       "1984"
     ],
     [
-      "8.00",
+      "5.00",
       "Paul McCartney",
       "Once Upon a Long Ago",
       "12\"",
@@ -94,17 +104,17 @@
       "1987"
     ],
     [
-      "8.00",
+      "5.00",
       "Paul McCartney",
-      "Pipes of Peace",
+      "Pipes Of Peace",
       "LP",
       "Rock / Pop",
-      "VG+/VG+",
+      "VG+/VG",
       "PCTC1652301",
-      "1983"
+      ""
     ],
     [
-      "6.00",
+      "2.00",
       "Paul McCartney",
       "Spies Like Us",
       "",
@@ -114,7 +124,7 @@
       ""
     ],
     [
-      "8.00",
+      "5.00",
       "Paul McCartney",
       "Take It Away",
       "12\"",
@@ -124,7 +134,7 @@
       "1982"
     ],
     [
-      "6.00",
+      "2.00",
       "Paul McCartney",
       "Those Were The Days",
       "",
@@ -134,7 +144,7 @@
       "1968"
     ],
     [
-      "8.00",
+      "5.00",
       "Paul McCartney",
       "Tug of War",
       "LP",
@@ -144,7 +154,17 @@
       "1982"
     ],
     [
-      "6.00",
+      "9.95",
+      "Paul McCartney & Wings",
+      "Band On The Run",
+      "LP",
+      "",
+      "VG/G+",
+      "PAS 10007",
+      "1973"
+    ],
+    [
+      "2.00",
       "Paul McCartney & Wings",
       "Helen Wheels/Country Dreamer",
       "7\"",
@@ -154,17 +174,17 @@
       ""
     ],
     [
-      "6.00",
+      "2.00",
       "Paul McCartney Waterfalls",
       "",
       "7\"",
       "",
       "VG+/VG",
       "R 6037",
-      "1980.0"
+      "1980"
     ],
     [
-      "6.00",
+      "2.00",
       "Michael Jackson",
       "Farewell My Summer Love",
       "7\"",
@@ -174,7 +194,7 @@
       "1984"
     ],
     [
-      "6.00",
+      "2.00",
       "Michael Jackson",
       "One Day In Your Life",
       "7\"",
@@ -184,7 +204,27 @@
       "1975"
     ],
     [
-      "4.80",
+      "2.00",
+      "Michael Jackson Beat It",
+      "",
+      "7\"",
+      "",
+      "VG/VG",
+      "EPC A 3258",
+      "1982"
+    ],
+    [
+      "2.00",
+      "Michael Jackson Billie Jean",
+      "",
+      "7\"",
+      "",
+      "VG/VG+",
+      "EPC A3084",
+      "1983"
+    ],
+    [
+      "4.95",
       "Michael Jackson Farewell My Summer Love",
       "",
       "LP",
@@ -194,7 +234,7 @@
       ""
     ],
     [
-      "8.00",
+      "5.00",
       "George Michael",
       "Careless Whisper",
       "12\"",
@@ -204,7 +244,7 @@
       "1984"
     ],
     [
-      "6.00",
+      "2.00",
       "George Michael",
       "A Different Corner",
       "7\"",
@@ -214,7 +254,7 @@
       "1986"
     ],
     [
-      "8.00",
+      "2.00",
       "George Michael",
       "Kissing A Fool",
       "7\"",
@@ -224,7 +264,7 @@
       "1987"
     ],
     [
-      "6.00",
+      "2.00",
       "George Michael Don't Let The Sun Go Down On Me",
       "",
       "7\"",
@@ -234,7 +274,17 @@
       ""
     ],
     [
-      "6.00",
+      "2.00",
+      "Pink Floyd Another Brick In The Wall (Part II)",
+      "",
+      "7\"",
+      "",
+      "VG+/VG",
+      "HAR 5194",
+      "1979"
+    ],
+    [
+      "2.00",
       "Take That",
       "Everything Changes",
       "",
@@ -244,7 +294,7 @@
       "1993"
     ],
     [
-      "6.00",
+      "2.00",
       "Take That",
       "I Found Heaven",
       "7\"",
@@ -254,7 +304,7 @@
       "1992"
     ],
     [
-      "6.00",
+      "2.00",
       "Take That",
       "Relight My Fire / Why Can't I Wake Up With You",
       "7\"",
@@ -264,7 +314,7 @@
       ""
     ],
     [
-      "6.00",
+      "2.00",
       "Take That",
       "Why Can't I Wake Up With You",
       "",
@@ -274,7 +324,7 @@
       "1993"
     ],
     [
-      "10.00",
+      "9.95",
       "U2",
       "Desire",
       "12\"",
@@ -284,17 +334,57 @@
       "1988"
     ],
     [
-      "6.00",
+      "2.00",
+      "U2",
+      "New Year's Day",
+      "7\"",
+      "",
+      "VG/VG",
+      "WIP 6848",
+      "1983"
+    ],
+    [
+      "2.00",
+      "U2",
+      "Pride",
+      "",
+      "Rock",
+      "EX/VG",
+      "ISD 202",
+      "1984"
+    ],
+    [
+      "2.00",
+      "U2",
+      "Pride (In The Name Of Love)",
+      "7\"",
+      "Rock",
+      "VG+/G+",
+      "IS 202",
+      "1984"
+    ],
+    [
+      "2.00",
       "U2",
       "Two Hearts Beat As One",
       "7\"",
       "Rock",
       "VG/G+",
       "IS 109",
-      "1983.0"
+      "1983"
     ],
     [
-      "6.00",
+      "2.00",
+      "U2",
+      "The Unforgettable Fire",
+      "7\"",
+      "",
+      "VG/VG",
+      "IS 220",
+      "1985"
+    ],
+    [
+      "2.00",
       "U2 With Bb King When Love Comes To Town",
       "",
       "7\"",
@@ -304,7 +394,7 @@
       "1988"
     ],
     [
-      "8.00",
+      "2.00",
       "Gary Numan",
       "Call Out The Dogs",
       "7\"",
@@ -314,7 +404,7 @@
       "1985"
     ],
     [
-      "6.00",
+      "2.00",
       "Gary Numan",
       "I Die You Die",
       "7\"",
@@ -324,7 +414,7 @@
       "1980"
     ],
     [
-      "8.00",
+      "5.00",
       "Gary Numan",
       "London Time",
       "12\"",
@@ -334,7 +424,7 @@
       "1987"
     ],
     [
-      "10.00",
+      "9.95",
       "Gary Numan",
       "Music For Chameleons",
       "12\"",
@@ -344,7 +434,7 @@
       "1982"
     ],
     [
-      "6.00",
+      "2.00",
       "Gary Numan",
       "This Wreckage VG/G+",
       "7\"",
@@ -354,7 +444,7 @@
       "1980"
     ],
     [
-      "6.00",
+      "2.00",
       "Gary Numan",
       "We Are Glass",
       "7\"",
@@ -364,7 +454,7 @@
       "1980"
     ],
     [
-      "8.00",
+      "5.00",
       "Gary Numan",
       "We Take Mystery To Bed",
       "12\"",
@@ -374,7 +464,7 @@
       "1982"
     ],
     [
-      "8.00",
+      "5.00",
       "Gary Numan",
       "White Boys And Heroes",
       "12\"",
@@ -384,7 +474,7 @@
       "1982"
     ],
     [
-      "8.00",
+      "7.95",
       "Gary Numan & Dramatis Love Needs No Disguise",
       "",
       "",
@@ -394,7 +484,7 @@
       "1981"
     ],
     [
-      "6.00",
+      "2.00",
       "Gary Numan Cars",
       "",
       "7\"",
@@ -404,7 +494,37 @@
       "1979"
     ],
     [
-      "6.00",
+      "2.00",
+      "Gary Numan The Live EP",
+      "",
+      "7\"",
+      "",
+      "VG/VG",
+      "NU 7",
+      "1985"
+    ],
+    [
+      "2.00",
+      "Gary Numan This Wreckage",
+      "",
+      "7\"",
+      "",
+      "VG+/VG",
+      "BEG 50",
+      "1980"
+    ],
+    [
+      "2.00",
+      "Sade",
+      "The Sweetest Taboo",
+      "7\"",
+      "",
+      "VG+/VG",
+      "A6609",
+      "1985"
+    ],
+    [
+      "2.00",
       "Sade Cafe My Oh My",
       "",
       "",
@@ -414,7 +534,17 @@
       "1980"
     ],
     [
-      "6.00",
+      "2.00",
+      "Sade Your Love Is King",
+      "",
+      "7\"",
+      "",
+      "VG+/VG",
+      "A 4137",
+      "1984"
+    ],
+    [
+      "2.00",
       "Bob Marley & The Wailers One Love",
       "",
       "7\"",
@@ -424,27 +554,7 @@
       "1984"
     ],
     [
-      "6.00",
-      "Bob Marley One Love",
-      "",
-      "",
-      "",
-      "VG+/G+",
-      "IS 169",
-      "1977"
-    ],
-    [
-      "6.00",
-      "The Beatles",
-      "From Me To You",
-      "7\"",
-      "",
-      "VG/VG",
-      "R5015",
-      ""
-    ],
-    [
-      "6.00",
+      "2.00",
       "The Beatles",
       "I Feel Fine",
       "7\"",
@@ -454,7 +564,7 @@
       "1964"
     ],
     [
-      "6.00",
+      "2.00",
       "The Beatles",
       "Movie Medley",
       "7\"",
@@ -464,7 +574,7 @@
       "1982"
     ],
     [
-      "6.00",
+      "2.00",
       "The Beatles",
       "She Loves You",
       "7\"",
@@ -474,7 +584,7 @@
       ""
     ],
     [
-      "6.00",
+      "2.00",
       "The Beatles",
       "Ticket To Ride",
       "7\"",
@@ -484,7 +594,7 @@
       "1965"
     ],
     [
-      "6.00",
+      "2.00",
       "The Beatles",
       "With Billy Preston Get Back",
       "7\"",
@@ -494,17 +604,17 @@
       "1969"
     ],
     [
-      "6.00",
-      "The Beatles All My Loving EP",
+      "39.95",
+      "The Beatles Last Live Show",
       "",
-      "7\"",
+      "LP",
       "",
-      "VG/VG",
-      "GEP 8891",
-      "1964"
+      "VG/VG+",
+      "TMQ71012",
+      ""
     ],
     [
-      "6.00",
+      "2.00",
       "Queen",
       "Another One Bites The Dust",
       "7\"",
@@ -514,7 +624,7 @@
       "1980"
     ],
     [
-      "6.00",
+      "2.00",
       "Queen",
       "Bicycle Race / Fat Bottomed Girls",
       "7\"",
@@ -524,17 +634,17 @@
       "1978"
     ],
     [
-      "6.00",
+      "2.00",
       "Queen",
       "Crazy Little Thing Called Love",
       "7\"",
       "Rock",
-      "VG+/VG+",
-      "EMI5001",
-      ""
+      "VG+/VG",
+      "EMI 5001",
+      "1979"
     ],
     [
-      "6.00",
+      "2.00",
       "Queen",
       "Flash",
       "7\"",
@@ -544,7 +654,7 @@
       "1980"
     ],
     [
-      "6.00",
+      "2.00",
       "Queen",
       "Friends Will Be Friends",
       "7\"",
@@ -554,7 +664,7 @@
       "1986"
     ],
     [
-      "10.00",
+      "9.95",
       "Queen",
       "I Want It All",
       "",
@@ -564,7 +674,7 @@
       "1989"
     ],
     [
-      "10.00",
+      "9.95",
       "Queen",
       "Radio Ga Ga",
       "12\"",
@@ -574,7 +684,7 @@
       "1984"
     ],
     [
-      "6.00",
+      "2.00",
       "Queen",
       "Seven Seas of Rhye",
       "7\"",
@@ -584,7 +694,7 @@
       "1974"
     ],
     [
-      "6.00",
+      "2.00",
       "Queen",
       "Tie Your Mother Down",
       "7\"",
@@ -594,7 +704,7 @@
       "1976"
     ],
     [
-      "6.00",
+      "2.00",
       "Queen",
       "We Are The Champions / We Will Rock You",
       "7\"",
@@ -604,7 +714,27 @@
       "1977"
     ],
     [
-      "6.00",
+      "2.00",
+      "The Cure Why Can't I Be You?",
+      "",
+      "7\"",
+      "",
+      "VG/VG",
+      "FICS 25",
+      "1987"
+    ],
+    [
+      "2.00",
+      "David Bowie",
+      "Blue Jean",
+      "7\"",
+      "Electronic",
+      "VG+/G+",
+      "EA 181",
+      "1984"
+    ],
+    [
+      "2.00",
       "David Bowie",
       "Cat People",
       "7\"",
@@ -614,7 +744,7 @@
       "1982"
     ],
     [
-      "6.00",
+      "2.00",
       "David Bowie",
       "Knock on Wood/ Panic In Detroit",
       "7\"",
@@ -624,7 +754,17 @@
       "1974"
     ],
     [
-      "10.00",
+      "2.00",
+      "David Bowie",
+      "Let's Dance",
+      "7\"",
+      "",
+      "VG+/VG",
+      "EA 152",
+      "1983"
+    ],
+    [
+      "9.95",
       "David Bowie",
       "Mick Jagger Dancing In The Street",
       "",
@@ -634,27 +774,7 @@
       "1985"
     ],
     [
-      "8.00",
-      "David Bowie",
-      "Pat Metheny This Is Not America",
-      "",
-      "Rock / Stage & Screen",
-      "VG/VG",
-      "12EA190",
-      "1985"
-    ],
-    [
-      "6.00",
-      "David Bowie",
-      "Rebel Rebel",
-      "7\"",
-      "",
-      "VG/VG",
-      "LPBO 5009",
-      "1973"
-    ],
-    [
-      "10.00",
+      "9.95",
       "David Bowie",
       "When The Wind Blows",
       "12\"",
@@ -664,7 +784,7 @@
       "1986"
     ],
     [
-      "6.00",
+      "2.00",
       "David Bowie & Mick Jagger Dancing In The Street",
       "",
       "",
@@ -674,7 +794,17 @@
       "1985"
     ],
     [
-      "6.00",
+      "2.00",
+      "David Bowie Fashion",
+      "",
+      "7\"",
+      "",
+      "VG/VG",
+      "BOW 7",
+      "1980"
+    ],
+    [
+      "2.00",
       "David Bowie Knock On Wood",
       "",
       "7\"",
@@ -684,17 +814,7 @@
       "1974"
     ],
     [
-      "10.00",
-      "David Bowie Tumble And Twirl",
-      "",
-      "12\"",
-      "",
-      "VG/G+",
-      "12EA 187",
-      "1984.0"
-    ],
-    [
-      "10.00",
+      "9.95",
       "New Order",
       "England Remix",
       "12\"",
@@ -704,7 +824,7 @@
       "1990"
     ],
     [
-      "6.00",
+      "2.00",
       "New Order",
       "World in Motion",
       "",
